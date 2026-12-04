@@ -1,10 +1,17 @@
 {
   "ready": true,
-  "file": "TROVEN-Windows.exe",
-  "sizeBytes": 26656768,
-  "sha256": "f83caf88ef0d1b9eafcfc1a9181b68dfaf2b66426767e90872ac9896f694a037",
+  "file": "TROVEN-Windows-offline.zip",
+  "sizeBytes": 411528484,
+  "sha256": "7b074fa85091dd12ab500d6eacba7c1ef0e818b32473052bd3928c5b6996754f",
+  "format": "portable-zip",
+  "includes": [
+    "G-176M",
+    "Whisper tiny"
+  ],
+  "tts": "Windows SAPI (provided by Windows, not bundled)",
   "linux": {
     "ready": true,
+    "tag": "v0.5.0",
     "file": "TROVEN-Linux-amd64.deb",
     "sizeBytes": 324855440,
     "sha256": "facebada3aff8ca36bd3b35bebff740c5659a32f439fba42b3c9f693cb6e9e49",
@@ -17,5 +24,5 @@
     ],
     "url": "https://github.com/14987123498/troven-site/releases/download/v0.5.0/TROVEN-Linux-amd64.deb"
   },
-  "url": "https://github.com/14987123498/troven-site/releases/download/v0.5.0/TROVEN-Windows.exe"
+  "url": "https://github.com/14987123498/troven-site/releases/download/v0.5.1/TROVEN-Windows-offline.zip"
 }
